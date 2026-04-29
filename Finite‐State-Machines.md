@@ -1,5 +1,3 @@
-# Finite-State Machines
-
 ## Maze Robot FSM
 
 image here
