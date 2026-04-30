@@ -126,58 +126,31 @@
 - Better understanding of the Finite State Machine and how states transition
 - How to structure behavior-based logic
 
-##Detecting and Avoiding Objects: Adam Atif
+## Detecting and Avoiding Obstacles – Adam Atif
+
+**Errors Hit:**
+- Robot sometimes didn’t stop in time when something was too close.
+- Ultrasonic sensor gave inconsistent or jumpy readings, causing false triggers.
+- Turn angle was too small, so the robot still brushed against obstacles.
+-Robot occasionally failed to resume moving after avoiding an obstacle.  
+                                                                                                           
+**Changes Made:**
+- Set a clear distance threshold so the robot knows exactly when an obstacle is too close.
+- Added a quick-stop behavior so the robot immediately halts when something enters that range.                                                       - Increased the turn angle so the robot makes a big enough turn to actually avoid the obstacle.
+-Added a clear‑path check so the robot only moves forward again when the front area is safe.
+-Cleaned up the state transitions so the robot smoothly switches between cruising, avoiding, and resuming.
 
 
-Errors Hit: 
-Robot not stopping in time when an obstacle was within the threshold distance.
-
-Inconsistent ultrasonic readings causing false positives and missed obstacles.
-
-Turn angle too small, causing the robot to clip or graze obstacles instead of fully avoiding them.
-
-Robot failing to resume forward motion after successfully avoiding an obstacle.
-
-Set a clear distance threshold so the robot knows exactly when something is “too close”.
-
-Added a quick-stop behavior so the robot immediately halts when an obstacle enters that range.
-
-Adjusted the turn angle so the robot makes a big enough turn to actually avoid the obstacle instead of brushing past it.
-
-Added a check for a clear path so the robot only moves forward again when the area in front is safe.
-
-Cleaned up the state transitions so the robot smoothly switches between moving, avoiding, and resuming without getting stuck.
+**Expected Result:**
+- Robot cruises forward while constantly checking the distance ahead.
+- When something gets too close, the robot stops right away.
+- After stopping, it makes a large enough turn to safely steer around the obstacle.
+- Once the path is clear again, the robot returns to normal forward movement.
+-Overall behavior should be smooth navigation, no collisions, and reliable obstacle avoidance.  
+                                                                              
+**Lessons Learned:**
+- How to fine‑tune ultrasonic sensor thresholds so the robot reacts at the right moment.
+- That stop timing is critical. Even small delays can cause collisions.
+- How adjusting the turn angle affects the robot’s ability to recover and stay on course.                                                                           -A stronger understanding of state‑based behavior design and clean transitions.
 
 
-Changes Made: 
-Set a clear distance threshold so the robot knows exactly when something is too close.
-
-Added a quick-stop behavior so the robot immediately halts when an obstacle enters that range.
-
-Adjusted the turn angle so the robot makes a big enough turn to actually avoid the obstacle instead of brushing past it.
-
-Added a check for a clear path so the robot only moves forward again when the area in front is safe.
-
-Cleaned up the state transitions so the robot smoothly switches between moving, avoiding, and resuming without getting stuck.
-
-
-Expected Result: 
-The robot moves forward normally while constantly checking the distance in front of it.
-
-When something gets too close, the robot stops right away instead of drifting forward.
-
-After stopping, it makes a large enough turn to safely steer around the obstacle.
-
-Once the path in front is clear again, the robot goes back to cruising without hesitation.
-
-Overall, the robot should navigate smoothly, avoid collisions, and stay on track through the maze.
-
-Lessons Learned: How important it is to tune the ultrasonic sensor so the robot reacts at the right moment.
-
-That stop timing matters. Even a small delay can cause the robot to bump into things.
-
-How adjusting the turn angle changes the robot’s ability to recover and continue its path.
-
-A better understanding of how to design clean state transitions so the robot doesn’t get stuck switching behaviors.
-
-The value of having clear acceptance criteria (distance, stop time, turn angle) because they make testing and debugging way easier.
