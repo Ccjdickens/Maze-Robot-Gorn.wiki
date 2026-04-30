@@ -48,3 +48,30 @@
 - Learning how to define behaviors on color-related instances
 - Working with audio commands
 
+---
+
+### Exit Behavior
+
+**Errors Hit**:
+
+* Robot did not stop immediately after detecting the exit
+* Robot continued executing previous behaviors after reaching the exit
+* No clear indication that the mission was completed
+
+**Changes Made**:
+
+* Added a condition to detect yellow color as the exit
+* Added commands to stop all movement and active behaviors
+* Added mission completion feedback with display and sound
+
+**Final Result**:
+
+* Robot detects the yellow object as the insertion/exit point
+* Robot completely stops all movement and behaviors
+* Robot displays "MISSION COMPLETED" and plays a sound
+
+**lessons learned**:
+
+* Importance of defining a clear exit state in the FSM
+* How to properly stop all active behaviors
+* How to provide visual and audio feedback for completion
