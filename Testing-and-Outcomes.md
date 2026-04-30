@@ -21,6 +21,8 @@
 - A good understanding of binary numbers.
 - How to code a robot to follow a line precisely.
 
+------
+
 ### Pushing Object - Joshua Parker
 
 **Errors Hit**:  
