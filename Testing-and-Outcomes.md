@@ -1,3 +1,26 @@
+## Line Following - Chloe Dickens
+
+**Errors Hit:**
+- Robot turning too far when it came to turning.
+- Having the code run for more than 5 seconds. 
+- The robot would sometimes keep going in a straight line when it was supposed to turn.
+
+**Changes Made:**
+- Added a loop, which allows the bot to keep following the line. The loop is the `CRUISE` state.
+- Adjusted the errors and corrections, letting the bot turn right.
+
+
+**Expected Result:**
+- Robot continues to stay to the right of the line, following it until the end of the course.
+- The robot will use the line as a way to move, traversing the maze via the line.
+- The robot will only stop when detecting an object; otherwise will keep following the line.
+- If the robot makes a mistake, it will correct itself promptly.
+
+**Lessons Learned:**
+- Using the robot’s sensors to understand where the line would be.
+- A good understanding of binary numbers.
+- How to code a robot to follow a line precisely.
+
 ### Pushing Object - Joshua Parker
 
 **Errors Hit**:  
