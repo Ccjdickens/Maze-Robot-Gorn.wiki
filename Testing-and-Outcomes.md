@@ -128,6 +128,7 @@
 
 ##Detecting and Avoiding Objects: Adam Atif
 
+
 Errors Hit: 
 Robot not stopping in time when an obstacle was within the threshold distance.
 
