@@ -75,3 +75,28 @@
 * Importance of defining a clear exit state in the FSM
 * How to properly stop all active behaviors
 * How to provide visual and audio feedback for completion
+
+-----
+
+## Identifying the Right Sample
+
+**Errors Hit:**
+- Camera returning incorrect or null color values
+- Overall Structure of the Repo causing problems 
+- Non-target objects triggering incorrect responses
+
+**Changes Made:**
+- Added `isTargetObject()` method to compare detected color against predefined criteria
+- Added `stopAllBehaviors()` before scanning to ensure accurate color detection
+- Implemented `handleDetectedObject()` with a switch statement to handle all 4 object types
+
+**Expected Result:**
+- Robot detects objects within 15cm using the ultrasonic sensor
+- Robot stops all behaviors and uses the camera to identify the object's color
+- Robot correctly identifies the red cup as the target sample and triggers retrieval
+- Robot ignores non-target objects and resumes cruising
+
+**Lessons Learned:**
+- How to use the camera sensor to detect and compare object colors
+- Better understanding of the Finite State Machine and how states transition
+- How to structure behavior-based logic
