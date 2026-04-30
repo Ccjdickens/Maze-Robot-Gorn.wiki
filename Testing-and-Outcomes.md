@@ -126,7 +126,8 @@
 - Better understanding of the Finite State Machine and how states transition
 - How to structure behavior-based logic
 
-Detecting and Avoiding Objects: Adam Atif
+##Detecting and Avoiding Objects: Adam Atif
+
 Errors Hit: 
 Robot not stopping in time when an obstacle was within the threshold distance.
 
