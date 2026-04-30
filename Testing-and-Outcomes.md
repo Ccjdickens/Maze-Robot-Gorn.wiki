@@ -78,7 +78,7 @@
 
 -----
 
-## Identifying the Right Sample
+## Identifying Object - Tyler Donahoe
 
 **Errors Hit:**
 - Camera returning incorrect or null color values
