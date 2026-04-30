@@ -1,3 +1,30 @@
+### Detecting and Avoiding Obstacles – Adam Atif
+
+**Errors Hit:**
+- Robot sometimes didn’t stop in time when something was too close.
+- Ultrasonic sensor gave inconsistent or jumpy readings, causing false triggers.
+- Turn angle was too small, so the robot still brushed against obstacles.
+- Robot occasionally failed to resume moving after avoiding an obstacle.  
+                                                                                                           
+**Changes Made:**
+- Set a clear distance threshold so the robot knows exactly when an obstacle is too close.
+- Added a quick-stop behavior so the robot immediately halts when something enters that range.                                                       - Increased the turn angle so the robot makes a big enough turn to actually avoid the obstacle.
+-Added a clear‑path check so the robot only moves forward again when the front area is safe.
+- Cleaned up the state transitions so the robot smoothly switches between cruising, avoiding, and resuming.
+
+
+**Expected Result:**
+- Robot cruises forward while constantly checking the distance ahead.
+- When something gets too close, the robot stops right away.
+- After stopping, it makes a large enough turn to safely steer around the obstacle.
+- Once the path is clear again, the robot returns to normal forward movement.
+-Overall behavior should be smooth navigation, no collisions, and reliable obstacle avoidance.  
+                                                                              
+**Lessons Learned:**
+- How to fine‑tune ultrasonic sensor thresholds so the robot reacts at the right moment.
+- That stop timing is critical. Even small delays can cause collisions.
+- How adjusting the turn angle affects the robot’s ability to recover and stay on course.                                                                           -A stronger understanding of state‑based behavior design and clean transitions.
+
 ### Line Following - Chloe Dickens
 
 **Errors Hit:**
@@ -125,32 +152,3 @@
 - How to use the camera sensor to detect and compare object colors
 - Better understanding of the Finite State Machine and how states transition
 - How to structure behavior-based logic
-
-## Detecting and Avoiding Obstacles – Adam Atif
-
-**Errors Hit:**
-- Robot sometimes didn’t stop in time when something was too close.
-- Ultrasonic sensor gave inconsistent or jumpy readings, causing false triggers.
-- Turn angle was too small, so the robot still brushed against obstacles.
--Robot occasionally failed to resume moving after avoiding an obstacle.  
-                                                                                                           
-**Changes Made:**
-- Set a clear distance threshold so the robot knows exactly when an obstacle is too close.
-- Added a quick-stop behavior so the robot immediately halts when something enters that range.                                                       - Increased the turn angle so the robot makes a big enough turn to actually avoid the obstacle.
--Added a clear‑path check so the robot only moves forward again when the front area is safe.
--Cleaned up the state transitions so the robot smoothly switches between cruising, avoiding, and resuming.
-
-
-**Expected Result:**
-- Robot cruises forward while constantly checking the distance ahead.
-- When something gets too close, the robot stops right away.
-- After stopping, it makes a large enough turn to safely steer around the obstacle.
-- Once the path is clear again, the robot returns to normal forward movement.
--Overall behavior should be smooth navigation, no collisions, and reliable obstacle avoidance.  
-                                                                              
-**Lessons Learned:**
-- How to fine‑tune ultrasonic sensor thresholds so the robot reacts at the right moment.
-- That stop timing is critical. Even small delays can cause collisions.
-- How adjusting the turn angle affects the robot’s ability to recover and stay on course.                                                                           -A stronger understanding of state‑based behavior design and clean transitions.
-
-
