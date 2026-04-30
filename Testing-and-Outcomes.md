@@ -1,4 +1,4 @@
-## Line Following - Chloe Dickens
+### Line Following - Chloe Dickens
 
 **Errors Hit:**
 - Robot turning too far when it came to turning.
