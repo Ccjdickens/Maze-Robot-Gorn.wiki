@@ -50,7 +50,7 @@
 
 ---
 
-### Exit Behavior
+### Exit Behavior -- Omar Moustafa
 
 **Errors Hit**:
 
